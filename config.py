@@ -84,4 +84,11 @@ def get_hf_token() -> str | None:
                 k, v = line.split("=", 1)
                 if k.strip() in ("HF_TOKEN", "HUGGINGFACE_HUB_TOKEN") and v.strip():
                     return v.strip().strip("'\"")
+    # Streamlit Cloud secrets
+    try:
+        import streamlit as st
+        if st.secrets.get("HF_TOKEN"):
+            return st.secrets["HF_TOKEN"]
+    except Exception:
+        pass
     return None   # falls back to a token cached by `huggingface-cli login`, if any
