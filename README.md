@@ -60,3 +60,9 @@ scripts/verify_setup.py     run after install      tests/  tests that need no to
 ```
 Uploaded videos are cached in `app_data/uploads/` (delete freely); history is `app_data/history.json`.
 Limits: 30 min per video (`VD_MAX_MINUTES`), formats MP4/AVI/MOV.
+
+## 🚀 Live Demo
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)]([YOUR_STREAMLIT_URL](https://anamoly-detection-system-m3dlykp99nybpf3sk5fjq5.streamlit.app/))
+
+**Live Application:** [Click Here]([YOUR_STREAMLIT_URL](https://anamoly-detection-system-m3dlykp99nybpf3sk5fjq5.streamlit.app/))
