@@ -63,6 +63,8 @@ Limits: 30 min per video (`VD_MAX_MINUTES`), formats MP4/AVI/MOV.
 
 ## 🚀 Live Demo
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)]([YOUR_STREAMLIT_URL](https://anamoly-detection-system-m3dlykp99nybpf3sk5fjq5.streamlit.app/))
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://anamoly-detection-system-m3dlykp99nybpf3sk5fjq5.streamlit.app/)
 
-**Live Application:** [Click Here]([YOUR_STREAMLIT_URL](https://anamoly-detection-system-m3dlykp99nybpf3sk5fjq5.streamlit.app/))
+**Live Application:** [Anomaly Detection System](https://anamoly-detection-system-m3dlykp99nybpf3sk5fjq5.streamlit.app/)
+
+
